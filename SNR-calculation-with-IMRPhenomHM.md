@@ -2,4 +2,7 @@ I used posterior samples for each events for all parameters, intrinsic (M, q, z,
 
 ### Important Observations
 Using the correct approximant IMRPhenomHM and lisabeta there are some events which have posterior samples with large mass ratio and high redshift and for which SNR values are very small. These events are following in given 91 events.
-* 
+* catalog_1_yrs.txt.92.87.h5
+* catalog_1_yrs.txt.92.195.h5
+* catalog_1_yrs.txt.92.332.h5
+* catalog_1_yrs.txt.92.337.h5
