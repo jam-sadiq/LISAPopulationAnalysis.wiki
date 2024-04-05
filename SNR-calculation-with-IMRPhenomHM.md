@@ -1,7 +1,7 @@
 I used posterior samples for each events for all parameters, intrinsic (M, q, z, Xi1, Xi2), extrinsic(No MonteCarlo) and use [script](https://github.com/JAMSADIQ/LISAPopulationAnalysis/blob/main/selectioneffects/optimal_SNR_on_posteriors_params_with_IMRPhenomHM.py) to compute the optimal SNR using lisabeta. The waveform model is IMRPhenomHM
 
 ### Large mass ratio and high redshift posteriors
-1. There are some events which have posterior samples with large mass ratio ($$q > 100$$) and redshift ($$z > 30$$) and for which SNR values are very small. These events are following.
+1. There are some events which have posterior samples with large mass ratio (q > 100) and redshift (z > 30) and for which SNR values are very small. These events are following.
 * catalog_1_yrs.txt.92.87.h5
 * catalog_1_yrs.txt.92.195.h5
 * catalog_1_yrs.txt.92.332.h5
