@@ -15,4 +15,4 @@ The plots for SNR as function of mass ratio and redshift are [here](https://gith
 * catalog_1_yrs.txt.92.172.h5  \,  index 6657
 * catalog_1_yrs.txt.92.119.h5  \,  index 11695
 
-The one common features in SNRs on samples for these files is that there are few SNR values which are too high compared to the most other samples and one event plot is here to check it.
+The one common features in SNRs on samples for these files is that there are few SNR values which are too high compared to the most other samples and one event plot is [here](https://github.com/JAMSADIQ/LISAPopulationAnalysis/blob/main/selectioneffects/Plots/q_Forcatalog_1_yrs.txt.92.172.png) to check it.
