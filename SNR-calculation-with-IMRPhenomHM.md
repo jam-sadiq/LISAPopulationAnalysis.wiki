@@ -7,4 +7,4 @@ Using the correct approximant IMRPhenomHM and lisabeta there are some events whi
 * catalog_1_yrs.txt.92.332.h5
 * catalog_1_yrs.txt.92.337.h5
 
-The plots foe SNR as function of mass ratio and redshift are [here](https://github.com/JAMSADIQ/LISAPopulationAnalysis/tree/main/selectioneffects/Plots)
+The plots for SNR as function of mass ratio and redshift are [here](https://github.com/JAMSADIQ/LISAPopulationAnalysis/tree/main/selectioneffects/Plots)
