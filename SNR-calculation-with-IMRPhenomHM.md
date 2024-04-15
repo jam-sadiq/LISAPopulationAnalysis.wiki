@@ -5,7 +5,7 @@ There are some events which have posterior samples with large mass ratio (q > 10
 * catalog_1_yrs.txt.92.87.h5
 * catalog_1_yrs.txt.92.195.h5
 * catalog_1_yrs.txt.92.332.h5
-* catalog_1_yrs.txt.92.337.h5
+* catalog_1_yrs.txt.92.377.h5
 
 The plots for SNR as function of mass ratio and redshift are [here](https://github.com/JAMSADIQ/LISAPopulationAnalysis/tree/main/selectioneffects/Plots)
 ### Posteriors with **nan** SNR
